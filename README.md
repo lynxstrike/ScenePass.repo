@@ -57,8 +57,8 @@ ScenePass finds intros and recaps automatically, then keeps working after the sc
 
 | | | |
 |---|---|---|
-| **Background Monitor** — watches your mounted libraries from the system tray and scans new episodes the moment they land, no manual re-scan. | **Scheduled Scans** — scan in a nightly window, or once, daily or weekly at a time you pick, so scans never compete with the TV you're actually watching. | **Family Share** — give everyone in the house their own profile. Held, unconfirmed results stay read-only for family members. |
-| **Mobile Remote** — check scan status, browse the held queue, and skip intros from your phone. | **App Themes** — six themes, light and dark. Tide, the default, comes with five palettes or builds one from four colors you pick. | **Localization** — the full interface in English or Spanish today, with more languages on the way. |
+| **Background Monitor** — watches your mounted libraries from the system tray and scans new episodes the moment they land, no manual re-scan. | **Scheduled Scans** — scan in a nightly window, or once, daily or weekly at a time you pick, so scans never compete with the TV you're actually watching. | **Family Share** — several PCs that use the same library share results and edits. A season scanned on one PC isn't scanned again on another. |
+| **Mobile Remote** — follow your scans from your phone: see progress, pause or resume, browse the episodes on hold, and get a notification when a scan finishes. | **App Themes** — six themes, light and dark. Tide, the default, comes with five palettes or builds one from four colors you pick. | **Localization** — the full interface in English or Spanish today, with more languages on the way. |
 
 ## Core Engine
 
