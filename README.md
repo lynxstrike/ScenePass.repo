@@ -36,14 +36,20 @@ new versions from, and where its issue tracker lives. It doesn't hold the source
 
 ---
 
-## Latest Release — 0.9.5
+## Newest Version — 0.9.7 RC-1
 
-- **Fixes:** no more hang on the splash screen when a network drive isn't there; no automatic update over a metered connection (new setting, on by default); restarting for an update or a language change during a scan now saves the scan instead of losing it; detection models load reliably when several scan threads start at once.
-- **New:** About ScenePass window (Help menu and tray), Exclusions as a grid with on/off rows and match counts, Recycle Bin always excluded, a Refresh window that shows where it is, clearer Dashboard wording, chapters read only by **Force Scan (read chapters)**, engine caches that survive moving or renaming a show, and a new start-up splash.
-- **Faster first scans:** video checks answered from saved evidence, and the graphics card or CPU decoder is picked automatically (the decoder settings are gone).
-- **Detection:** more accurate intro entry and exit points, recap exits that no longer stop early, and a second look at each season's recap exits.
+ScenePass offers this **release candidate** through **⬆ Updates**, or [download it here](https://github.com/lynxstrike/ScenePass.repo/releases/tag/v0.9.7-rc.1).
 
-Full notes are on the [Releases page](https://github.com/lynxstrike/ScenePass.repo/releases/latest).
+- **Fixes:** Database Backup and Restore work again; an intro or recap you marked as *not present* no longer comes back after a rescan, a moved show or Reapply Gold Ledger; a whole-library Refresh notices moved and deleted files; Delete Sidecars also removes the `.edl` and chapters files, so a player stops skipping.
+- **New look:** **Tide**, the new default theme, with its own palettes. The other five themes are still there, and a theme you picked yourself stays.
+- **Quicker reviewing:** **Undo** (Ctrl+Z) for your last 10 changes, keyboard shortcuts, and Confirm Held and Bulk Review on a whole season or show.
+- **Easier to find your way:** a **Get started** card on the Dashboard, the number of ticked episodes on the **Scan** button, and rarely used actions under **☰ More**.
+- **Faster scans:** the next season starts decoding early, the same pictures are no longer decoded several times, and repeated checks are remembered.
+- **Detection:** more accurate starts and ends for intros and recaps, fewer false ones, and more of those that used to be missed.
+
+**Previous version, 0.9.6:** the **Schedule Scan** window (scan now, in the scan window, once, daily or weekly), plus better intro and recap detection.
+
+Full notes for every version are on the [Releases page](https://github.com/lynxstrike/ScenePass.repo/releases).
 
 ## Highlights
 
@@ -51,8 +57,8 @@ ScenePass finds intros and recaps automatically, then keeps working after the sc
 
 | | | |
 |---|---|---|
-| **Background Monitor** — watches your mounted libraries from the system tray and scans new episodes the moment they land, no manual re-scan. | **Scheduled Scans** — set a nightly or weekly window so scans never compete with the TV you're actually watching. | **Family Share** — give everyone in the house their own profile. Held, unconfirmed results stay read-only for family members. |
-| **Mobile Remote** — check scan status, browse the held queue, and skip intros from your phone. | **App Themes** — total color customization; pick an accent and every panel, glow, and button follows. | **Localization** — the full interface in English or Spanish today, with more languages on the way. |
+| **Background Monitor** — watches your mounted libraries from the system tray and scans new episodes the moment they land, no manual re-scan. | **Scheduled Scans** — scan in a nightly window, or once, daily or weekly at a time you pick, so scans never compete with the TV you're actually watching. | **Family Share** — give everyone in the house their own profile. Held, unconfirmed results stay read-only for family members. |
+| **Mobile Remote** — check scan status, browse the held queue, and skip intros from your phone. | **App Themes** — six themes, light and dark. Tide, the default, comes with five palettes or builds one from four colors you pick. | **Localization** — the full interface in English or Spanish today, with more languages on the way. |
 
 ## Core Engine
 
